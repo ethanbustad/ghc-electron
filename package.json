@@ -18,7 +18,7 @@
   "author": "ethanbustad",
   "license": "CC0-1.0",
   "devDependencies": {
-    "electron": "^2.0.0"
+    "electron": "^39.8.4"
   },
   "bugs": {
     "url": "https://github.com/ethanbustad/ghc-electron/issues"
